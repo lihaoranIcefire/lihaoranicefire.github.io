@@ -11,7 +11,6 @@ location: "College Park, MD"
 - [Syllabus](../files/math121/Syllabus.pdf)
 - [Formula sheet](../files/math121/Formula_sheet.pdf)
 - [Arithmetic and Formulas](../files/math121/Arithmetic_and_Formulas.pdf)
-- [Lectures](../files/math121/MATH121_Fall_2019.pdf)
 - Exams
   - [Exam 1](../files/math121/Exam1.pdf)
   - [Exam 2](../files/math121/Exam2.pdf)
